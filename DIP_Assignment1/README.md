@@ -1,19 +1,19 @@
 # 多模態影像處理作業一：基礎演算法實作
-# DIP Assignment 1: Implementation of Fundamental Algorithms
+# MMIP Assignment 1: Implementation of Fundamental Algorithms
 
 ## 專案描述 (Project Description)
 
 本專案為多模態影像處理課程的作業一。主要目標為使用 Python 從零開始實作數項基礎影像處理演算法，包含影像讀取、影像增強與影像縮放等。所有功能均未使用高階便利函式庫 (如 OpenCV)，以深入理解演算法底層原理。
 
 ## 專案結構 (Project Structure)
-
+```
 .
 ├── main.py            # 主要的 Python 執行腳本
 ├── launch.sh          # Linux/macOS 環境下的快速啟動腳本
 ├── README.md          # 本說明檔案
 ├── data/              # 存放所有原始圖片的資料夾
 └── results/           # 程式執行後，所有結果圖會儲存於此
-
+```
 
 ## 功能實現 (Features Implemented)
 
